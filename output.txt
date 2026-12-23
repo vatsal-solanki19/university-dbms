@@ -1,0 +1,287 @@
+
+mysql> source C:\Users\HP\Desktop\univeristy\main.sql
+Query OK, 0 rows affected, 1 warning (0.00 sec)
+
+Query OK, 1 row affected (0.01 sec)
+
+Database changed
+Query OK, 0 rows affected (0.07 sec)
+
+Query OK, 0 rows affected (0.04 sec)
+
+Query OK, 0 rows affected (0.08 sec)
+
+Query OK, 0 rows affected (0.10 sec)
+
+Query OK, 0 rows affected (0.10 sec)
+
+Query OK, 10 rows affected (0.01 sec)
+Records: 10  Duplicates: 0  Warnings: 0
+
+Query OK, 10 rows affected (0.01 sec)
+Records: 10  Duplicates: 0  Warnings: 0
+
+Query OK, 10 rows affected (0.01 sec)
+Records: 10  Duplicates: 0  Warnings: 0
+
+Query OK, 10 rows affected (0.01 sec)
+Records: 10  Duplicates: 0  Warnings: 0
+
+Query OK, 10 rows affected (0.01 sec)
+Records: 10  Duplicates: 0  Warnings: 0
+
++---------+-------------------------+
+| dept_id | dept_name               |
++---------+-------------------------+
+|       1 | Computer Science        |
+|       2 | Mathematics             |
+|       3 | Information Technology  |
+|       4 | Mechanical Engineering  |
+|       5 | Civil Engineering       |
+|       6 | Electronics             |
+|       7 | Physics                 |
+|       8 | Chemistry               |
+|       9 | Management              |
+|      10 | Artificial Intelligence |
++---------+-------------------------+
+10 rows in set (0.00 sec)
+
++---------+------------+-----------+--------------------+------------+-------------+
+| stud_id | first_name | last_name | email              | birthdate  | enroll_date |
++---------+------------+-----------+--------------------+------------+-------------+
+|       1 | Vatsal     | Solanki   | vatsal@gmail.com   | 2003-05-12 | 2020-06-15  |
+|       2 | Trapti     | Solanki   | trapti@gmail.com   | 2004-02-20 | 2021-07-10  |
+|       3 | Darshan    | Tank      | darshan@gmail.com  | 2003-09-18 | 2022-06-20  |
+|       4 | Shradhha   | Tank      | shradhha@gmail.com | 2004-11-25 | 2023-07-15  |
+|       5 | Rahul      | Patel     | rahul@gmail.com    | 2003-03-10 | 2020-08-01  |
+|       6 | Priya      | Shah      | priya@gmail.com    | 2004-07-22 | 2021-06-12  |
+|       7 | Harsh      | Mehta     | harsh@gmail.com    | 2003-12-05 | 2022-08-10  |
+|       8 | Neha       | Joshi     | neha@gmail.com     | 2004-04-14 | 2023-06-18  |
+|       9 | Yash       | Desai     | yash@gmail.com     | 2003-08-30 | 2024-07-01  |
+|      10 | Karan      | Parmar    | karan@gmail.com    | 2004-01-16 | 2025-06-10  |
++---------+------------+-----------+--------------------+------------+-------------+
+10 rows in set (0.00 sec)
+
++-----------+---------------------+---------+---------+
+| course_id | course_name         | dept_id | credits |
++-----------+---------------------+---------+---------+
+|         1 | Introduction to SQL |       1 |       4 |
+|         2 | Data Structures     |       1 |       5 |
+|         3 | Mathematics         |       2 |       4 |
+|         4 | Calculus            |       2 |       3 |
+|         5 | Python Programming  |       1 |       5 |
+|         6 | Web Development     |       3 |       4 |
+|         7 | Java Programming    |       1 |       5 |
+|         8 | Physics             |       7 |       3 |
+|         9 | Database Design     |       1 |       4 |
+|        10 | Machine Learning    |      10 |       5 |
++-----------+---------------------+---------+---------+
+10 rows in set (0.00 sec)
+
++---------------+------------+-----------+----------------------+---------+
+| instructor_id | first_name | last_name | email                | dept_id |
++---------------+------------+-----------+----------------------+---------+
+|             1 | Vatsal     | Solanki   | vatsal.i@gmail.com   |       1 |
+|             2 | Trapti     | Solanki   | trapti.i@gmail.com   |       1 |
+|             3 | Darshan    | Tank      | darshan.i@gmail.com  |       2 |
+|             4 | Shradhha   | Tank      | shradhha.i@gmail.com |       3 |
+|             5 | Rahul      | Patel     | rahul.i@gmail.com    |       1 |
+|             6 | Priya      | Shah      | priya.i@gmail.com    |       2 |
+|             7 | Harsh      | Mehta     | harsh.i@gmail.com    |       7 |
+|             8 | Neha       | Joshi     | neha.i@gmail.com     |       3 |
+|             9 | Yash       | Desai     | yash.i@gmail.com     |      10 |
+|            10 | Karan      | Parmar    | karan.i@gmail.com    |       1 |
++---------------+------------+-----------+----------------------+---------+
+10 rows in set (0.00 sec)
+
++---------------+---------+-----------+-------------+
+| enrollment_id | stud_id | course_id | enroll_date |
++---------------+---------+-----------+-------------+
+|             1 |       1 |         1 | 2020-06-15  |
+|             2 |       1 |         2 | 2020-06-16  |
+|             3 |       2 |         1 | 2021-07-10  |
+|             4 |       3 |         1 | 2022-06-20  |
+|             5 |       4 |         1 | 2023-07-15  |
+|             6 |       5 |         1 | 2020-08-01  |
+|             7 |       6 |         1 | 2021-06-12  |
+|             8 |       7 |         3 | 2022-08-10  |
+|             9 |       8 |         4 | 2023-06-18  |
+|            10 |       9 |         5 | 2024-07-01  |
++---------------+---------+-----------+-------------+
+10 rows in set (0.00 sec)
+
++---------+------------+-----------+--------------------+------------+-------------+
+| stud_id | first_name | last_name | email              | birthdate  | enroll_date |
++---------+------------+-----------+--------------------+------------+-------------+
+|       4 | Shradhha   | Tank      | shradhha@gmail.com | 2004-11-25 | 2023-07-15  |
+|       8 | Neha       | Joshi     | neha@gmail.com     | 2004-04-14 | 2023-06-18  |
+|       9 | Yash       | Desai     | yash@gmail.com     | 2003-08-30 | 2024-07-01  |
+|      10 | Karan      | Parmar    | karan@gmail.com    | 2004-01-16 | 2025-06-10  |
++---------+------------+-----------+--------------------+------------+-------------+
+4 rows in set (0.00 sec)
+
++-------------+-------------+
+| course_name | dept_name   |
++-------------+-------------+
+| Mathematics | Mathematics |
+| Calculus    | Mathematics |
++-------------+-------------+
+2 rows in set (0.00 sec)
+
++---------------------+----------------+
+| course_name         | total_students |
++---------------------+----------------+
+| Introduction to SQL |              6 |
++---------------------+----------------+
+1 row in set (0.00 sec)
+
++---------+
+| stud_id |
++---------+
+|       1 |
++---------+
+1 row in set (0.00 sec)
+
++---------+
+| stud_id |
++---------+
+|       1 |
+|       2 |
+|       3 |
+|       4 |
+|       5 |
+|       6 |
+|       1 |
++---------+
+7 rows in set (0.00 sec)
+
++-------------+
+| avg_credits |
++-------------+
+|      4.2000 |
++-------------+
+1 row in set (0.00 sec)
+
++---------------------+----------------+
+| course_name         | total_students |
++---------------------+----------------+
+| Introduction to SQL |              6 |
+| Data Structures     |              1 |
+| Mathematics         |              1 |
+| Calculus            |              1 |
+| Python Programming  |              1 |
+| Web Development     |              0 |
+| Java Programming    |              0 |
+| Physics             |              0 |
+| Database Design     |              0 |
+| Machine Learning    |              0 |
++---------------------+----------------+
+10 rows in set (0.00 sec)
+
++---------+---------------------+
+| stud_id | course_name         |
++---------+---------------------+
+|       1 | Introduction to SQL |
+|       1 | Data Structures     |
+|       2 | Introduction to SQL |
+|       3 | Introduction to SQL |
+|       4 | Introduction to SQL |
+|       5 | Introduction to SQL |
+|       6 | Introduction to SQL |
+|       7 | Mathematics         |
+|       8 | Calculus            |
+|       9 | Python Programming  |
++---------+---------------------+
+10 rows in set (0.00 sec)
+
++---------+---------------------+
+| stud_id | course_name         |
++---------+---------------------+
+|       1 | Introduction to SQL |
+|       1 | Data Structures     |
+|       2 | Introduction to SQL |
+|       3 | Introduction to SQL |
+|       4 | Introduction to SQL |
+|       5 | Introduction to SQL |
+|       6 | Introduction to SQL |
+|       7 | Mathematics         |
+|       8 | Calculus            |
+|       9 | Python Programming  |
++---------+---------------------+
+10 rows in set (0.00 sec)
+
++------------+-----------+
+| first_name | last_name |
++------------+-----------+
+| Vatsal     | Solanki   |
+| Trapti     | Solanki   |
+| Darshan    | Tank      |
+| Shradhha   | Tank      |
+| Rahul      | Patel     |
+| Priya      | Shah      |
++------------+-----------+
+6 rows in set (0.00 sec)
+
++---------+------------+-------------+-----------------+
+| stud_id | first_name | enroll_date | enrollment_year |
++---------+------------+-------------+-----------------+
+|       1 | Vatsal     | 2020-06-15  |            2020 |
+|       2 | Trapti     | 2021-07-10  |            2021 |
+|       3 | Darshan    | 2022-06-20  |            2022 |
+|       4 | Shradhha   | 2023-07-15  |            2023 |
+|       5 | Rahul      | 2020-08-01  |            2020 |
+|       6 | Priya      | 2021-06-12  |            2021 |
+|       7 | Harsh      | 2022-08-10  |            2022 |
+|       8 | Neha       | 2023-06-18  |            2023 |
+|       9 | Yash       | 2024-07-01  |            2024 |
+|      10 | Karan      | 2025-06-10  |            2025 |
++---------+------------+-------------+-----------------+
+10 rows in set (0.00 sec)
+
++---------------+----------------+
+| instructor_id | full_name      |
++---------------+----------------+
+|             1 | Vatsal Solanki |
+|             2 | Trapti Solanki |
+|             3 | Darshan Tank   |
+|             4 | Shradhha Tank  |
+|             5 | Rahul Patel    |
+|             6 | Priya Shah     |
+|             7 | Harsh Mehta    |
+|             8 | Neha Joshi     |
+|             9 | Yash Desai     |
+|            10 | Karan Parmar   |
++---------------+----------------+
+10 rows in set (0.00 sec)
+
++---------------+---------+-----------+-------------+---------------+
+| enrollment_id | stud_id | course_id | enroll_date | running_total |
++---------------+---------+-----------+-------------+---------------+
+|             1 |       1 |         1 | 2020-06-15  |             1 |
+|             2 |       1 |         2 | 2020-06-16  |             2 |
+|             6 |       5 |         1 | 2020-08-01  |             3 |
+|             7 |       6 |         1 | 2021-06-12  |             4 |
+|             3 |       2 |         1 | 2021-07-10  |             5 |
+|             4 |       3 |         1 | 2022-06-20  |             6 |
+|             8 |       7 |         3 | 2022-08-10  |             7 |
+|             9 |       8 |         4 | 2023-06-18  |             8 |
+|             5 |       4 |         1 | 2023-07-15  |             9 |
+|            10 |       9 |         5 | 2024-07-01  |            10 |
++---------------+---------+-----------+-------------+---------------+
+10 rows in set (0.00 sec)
+
++---------+------------+-----------+-------------+----------------+
+| stud_id | first_name | last_name | enroll_date | student_status |
++---------+------------+-----------+-------------+----------------+
+|       1 | Vatsal     | Solanki   | 2020-06-15  | Senior         |
+|       2 | Trapti     | Solanki   | 2021-07-10  | Senior         |
+|       3 | Darshan    | Tank      | 2022-06-20  | Senior         |
+|       4 | Shradhha   | Tank      | 2023-07-15  | Junior         |
+|       5 | Rahul      | Patel     | 2020-08-01  | Senior         |
+|       6 | Priya      | Shah      | 2021-06-12  | Senior         |
+|       7 | Harsh      | Mehta     | 2022-08-10  | Senior         |
+|       8 | Neha       | Joshi     | 2023-06-18  | Junior         |
+|       9 | Yash       | Desai     | 2024-07-01  | Junior         |
+|      10 | Karan      | Parmar    | 2025-06-10  | Junior         |
++---------+------------+-----------+-------------+----------------+
+10 rows in set (0.00 sec)
